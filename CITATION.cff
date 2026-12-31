@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the paper below. For reproducibility, also identify the exact revision of the proof package used."
+type: software
+version: 1.0.0
+title: "Lean proofs for A missing triangle in polytope reconstruction"
+authors:
+  - family-names: Stepho
+    given-names: Fabien
+    affiliation: Independent researcher, France
+    orcid: "https://orcid.org/0009-0006-6271-2275"
+license: Apache-2.0
+repository-code: "https://github.com/fstepho/polytope-reconstruction-lean"
+keywords: [polytopes, reconstruction, rigidity, Lean]
+preferred-citation:
+  type: unpublished
+  title: "A missing triangle in polytope reconstruction"
+  authors:
+    - family-names: Stepho
+      given-names: Fabien
+      affiliation: Independent researcher, France
+      orcid: "https://orcid.org/0009-0006-6271-2275"
+  year: 2026
+  month: 12

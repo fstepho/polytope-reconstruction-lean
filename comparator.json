@@ -1,0 +1,9 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "PolytopeReconstruction",
+  "theorem_names": [
+    "PolytopeReconstruction.nine_vertex_theorem",
+    "PolytopeReconstruction.ten_vertex_theorem"
+  ],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}
